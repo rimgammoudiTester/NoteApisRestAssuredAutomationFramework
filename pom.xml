@@ -12,6 +12,7 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <suiteFile>suites/ApiExecution.xml</suiteFile>
     </properties>
 
 
@@ -96,9 +97,9 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.0.0</version>
                 <configuration>
-                    <!--suiteXmlFiles>
+                    <suiteXmlFiles>
                         <suiteXmlFile>${suiteFile}</suiteXmlFile>
-                    </suiteXmlFiles-->
+                    </suiteXmlFiles>
                 </configuration>
             </plugin>
         </plugins>
