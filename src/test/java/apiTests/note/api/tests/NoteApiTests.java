@@ -111,7 +111,7 @@ public class NoteApiTests extends NoteApis {
         Assertions.assertThat(notedDescription).isEqualTo(noteMap.get(NOTES_DESCRIPTION)).isNotBlank();
         Assertions.assertThat(noteCategory).isEqualTo(noteMap.get(NOTES_CATEGORY));
         Assertions.assertThat(noteId).isNotNull();
-        
+
 
     }
 

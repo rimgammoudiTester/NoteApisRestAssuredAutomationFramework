@@ -3,9 +3,7 @@
 <suite name="api test execution">
     <test name="test api execution">
         <classes>
-            <class name="apiTests.healthApiTests.HealthApiTests"/>
-            <class name="apiTests.configApiTests.ConfigApiTests"/>
-            <class name="apiTests.authentificationApiTests.getAuthenticatedApiTests"/>
+            <class name="apiTests.note.api.tests.NoteApiTests"/>
         </classes>
     </test>
 </suite>
